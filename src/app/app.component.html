@@ -1,0 +1,25 @@
+<table>
+  <caption><b>Calculator</b></caption>
+  <tr>
+    <td>First Number</td>
+    <td><input type="number" #firstNumber></td>
+  </tr>
+  <tr>
+    <td>Second Number</td>
+    <td><input type="number" #secondNumber></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>   
+      <button (click)="sum(+firstNumber.value, +secondNumber.value)">+</button>
+      <button (click)="subtract(+firstNumber.value, +secondNumber.value)">-</button>
+      <button (click)="multiply(+firstNumber.value, +secondNumber.value)">*</button>
+      <button (click)="divide(+firstNumber.value, +secondNumber.value)">/</button>
+    </td>
+  </tr>
+  <tr>
+    <td>Result</td>
+    <td>{{result}}</td>
+  </tr>
+
+</table>
